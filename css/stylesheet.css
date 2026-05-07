@@ -25,3 +25,24 @@ p {
     line-height: 1.7;
     margin-bottom: 16px;
 }
+
+.profile {
+    background: #eef0fb;
+    border-left: 4px solid #6b6bcc;
+    padding: 16px 20px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+}
+
+.profile h2 {
+    margin-top: 0;
+    color: #4a4a9a;
+}
+
+.lorem {
+    margin-top: 24px;
+}
+
+.lorem h2 {
+    color: #4a4a9a;
+}
